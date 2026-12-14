@@ -32,8 +32,6 @@ const db = new pg.Client({
 });
 db.connect();
 
-console.log(String(process.env.DB_PASSWORD));
-
 app.use(bodyParser.urlencoded({ extended: true }));
 app.use(express.static("public"));
 
